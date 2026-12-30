@@ -15,3 +15,4 @@ This repo contains my solutions to the [book](https://www.gopl.io/).
 - [Chapter 9: Concurrency with Shared Variables](/Ch9/)
 - [Chapter 10: Packages and the Go Tool](/Ch10/)
 - [Chapter 11: Testing](/Ch11/)
+- [Chapter 12: Reflection](/Ch12/)
